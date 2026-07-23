@@ -1,0 +1,49 @@
+[
+  {
+    "label": "Hard commodities",
+    "value": "Hard commodities",
+    "permanent": true,
+    "position": 0
+  },
+  {
+    "label": "Logging",
+    "value": "Logging",
+    "position": 1
+  },
+  {
+    "label": "Other natural disturbances",
+    "value": "Other natural disturbances",
+    "position": 2
+  },
+  {
+    "label": "Permanent agriculture",
+    "value": "Permanent agriculture",
+    "permanent": true,
+    "position": 3
+  },
+  {
+    "label": "Wildfire",
+    "value": "Wildfire",
+    "position": 4
+  },
+  {
+    "label": "Unknown",
+    "value": "Unknown",
+    "position": 5
+  },
+  {
+    "label": "Settlements & Infrastructure",
+    "value": "Settlements & Infrastructure",
+    "position": 6
+  },
+  {
+    "label": "Shifting cultivation",
+    "value": "Shifting cultivation",
+    "position": 7
+  },
+  {
+    "label": "Forestry",
+    "value": "Forestry",
+    "position": 8
+  }
+]
